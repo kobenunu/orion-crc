@@ -1,0 +1,10 @@
+.vscode/
+data/
+logs/
+old_orion/
+trident/
+trident_output/
+outputs/
+__pycache__/
+registered_proteomics_tiles/
+.claude/
